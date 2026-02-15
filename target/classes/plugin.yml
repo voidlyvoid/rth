@@ -1,0 +1,31 @@
+name: EconomicEngine
+version: 1.0.0
+description: "Persistent Economic Civilization Engine - Macroeconomic simulation for Hytale servers"
+author: "Economic Systems Team"
+main: com.economicengine.core.EconomicEnginePlugin
+
+permissions:
+  economic.admin:
+    description: "Access to all admin commands"
+    default: false
+  economic.territory.claim:
+    description: "Ability to claim territories"
+    default: true
+  economic.trade:
+    description: "Ability to execute trades"
+    default: true
+  economic.market:
+    description: "Ability to access global markets"
+    default: true
+  economic.guild.create:
+    description: "permission to create guilds"
+    default: false
+  economic.guild.manage:
+    description: "Ability to manage guild"
+    default: false
+  economic.production:
+    description: "Ability to produce resources"
+    default: true
+  economic.view.dashboard:
+    description: "Access to admin dashboard"
+    default: false

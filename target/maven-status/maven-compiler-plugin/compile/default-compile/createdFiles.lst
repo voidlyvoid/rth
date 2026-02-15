@@ -1,0 +1,7 @@
+com\economicengine\territory\TerritoryManager.class
+com\economicengine\admin\AdminDashboard.class
+com\economicengine\guild\GuildManager.class
+com\economicengine\economy\EconomicEngine$WarState.class
+com\economicengine\database\DatabaseManager.class
+com\economicengine\economy\EconomicEngine.class
+com\economicengine\config\ConfigManager.class
